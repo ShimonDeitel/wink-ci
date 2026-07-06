@@ -1,0 +1,29 @@
+{
+  "identifier" : "wink",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "2.99",
+      "familyShareable" : false,
+      "internalID" : "wink_pro_unlock",
+      "localizations" : [
+        {
+          "description" : "Unlocks unlimited inside jokes in your vault",
+          "displayName" : "Wink Pro",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "wink_pro_unlock",
+      "referenceName" : "Wink Pro Unlock",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_askToBuyEnabled" : false
+  },
+  "subscriptionGroups" : [],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
